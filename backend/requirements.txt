@@ -1,0 +1,4 @@
+fastapi>=0.110
+uvicorn>=0.29
+bcrypt>=4.1
+email-validator>=2.1
